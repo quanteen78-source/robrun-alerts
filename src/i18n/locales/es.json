@@ -56,7 +56,10 @@
     "cmdLanguage": "Cambia el idioma del servidor (8 idiomas).",
     "cmdSetupNews": "Activa, prueba o desactiva las noticias de Steam.",
     "cmdSetupWipe": "Configura el contador Federal Raid (7 días) y alertas.",
-    "cmdSetupGuide": "Instala el panel interactivo de Guía en este canal."
+    "cmdSetupGuide": "Instala el panel interactivo de Guía en este canal.",
+    "btnWebsite": "Sitio Web",
+    "btnTopgg": "Votar en Top.gg",
+    "btnInvite": "Añadir Bot"
   },
   "news": {
     "setupSuccess": "¡Las noticias y parches oficiales de ROB RUN en Steam están vinculados a <#{channelId}>! (Rol: {role})",

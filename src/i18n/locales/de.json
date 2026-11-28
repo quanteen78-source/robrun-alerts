@@ -56,7 +56,10 @@
     "cmdLanguage": "Wechselt die Serversprache (8 Sprachen verfügbar).",
     "cmdSetupNews": "Aktiviert, testet oder deaktiviert Steam Patchnotes.",
     "cmdSetupWipe": "Richtet den 7-Tage Federal Raid (Wipe) Timer & Alarme ein.",
-    "cmdSetupGuide": "Installiert das interaktive Guide-Panel in diesem Kanal."
+    "cmdSetupGuide": "Installiert das interaktive Guide-Panel in diesem Kanal.",
+    "btnWebsite": "Webseite",
+    "btnTopgg": "Auf Top.gg abstimmen",
+    "btnInvite": "Bot einladen"
   },
   "news": {
     "setupSuccess": "Offizielle ROB RUN Steam-News & Patchnotes sind jetzt mit <#{channelId}> verknüpft! (Rolle: {role})",

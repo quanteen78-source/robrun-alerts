@@ -56,7 +56,10 @@
     "cmdLanguage": "Sunucu dilini 8 dil arasından anında değiştirir.",
     "cmdSetupNews": "Steam yama notları ve duyuru takibini ayarlar/test eder.",
     "cmdSetupWipe": "7 günlük Federal Raid (Wipe) sayacı ve bildirimlerini kurar.",
-    "cmdSetupGuide": "Bulunduğun kanala kalıcı butonlu rehber panelini kurar."
+    "cmdSetupGuide": "Bulunduğun kanala kalıcı butonlu rehber panelini kurar.",
+    "btnWebsite": "Web Sitesi",
+    "btnTopgg": "Top.gg'de Oy Ver",
+    "btnInvite": "Botu Ekle"
   },
   "news": {
     "setupSuccess": "Steam yama notları ve resmi ROB RUN duyuruları <#{channelId}> kanalına bağlandı! (Rol: {role})",

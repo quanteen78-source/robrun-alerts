@@ -56,7 +56,10 @@
     "cmdLanguage": "Switch server language across 8 supported languages.",
     "cmdSetupNews": "Enable, test, or disable automatic Steam patch notes.",
     "cmdSetupWipe": "Configure the 7-day Federal Raid (Wipe) countdown and alerts.",
-    "cmdSetupGuide": "Deploy the permanent interactive Guide Panel in this channel."
+    "cmdSetupGuide": "Deploy the permanent interactive Guide Panel in this channel.",
+    "btnWebsite": "Website",
+    "btnTopgg": "Vote on Top.gg",
+    "btnInvite": "Add Bot"
   },
   "news": {
     "setupSuccess": "Official ROB RUN Steam patch notes & news are now linked to <#{channelId}>! (Role: {role})",

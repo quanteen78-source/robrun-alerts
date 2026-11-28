@@ -16,6 +16,8 @@ export const config = {
   statusPollMs: Math.max(120, Number(process.env.STATUS_POLL_SECONDS) || 180) * 1000,
   wipeTickMs: Math.max(30, Number(process.env.WIPE_TICK_SECONDS) || 60) * 1000,
   port: Number(process.env.PORT) || 3000,
+  websiteUrl: process.env.WEBSITE_URL?.trim() || 'https://robrun-alerts.onrender.com',
+  githubUrl: process.env.GITHUB_URL?.trim() || 'https://github.com/quanteen78-source/robrun-alerts',
 };
 
 export function validateConfig() {

@@ -56,7 +56,10 @@
     "cmdLanguage": "تغيير لغة السيرفر بين 8 لغات مدعومة.",
     "cmdSetupNews": "تفعيل أو اختبار أو إيقاف أخبار وتحديثات Steam.",
     "cmdSetupWipe": "إعداد عدّاد Federal Raid (7 أيام) والتنبيهات.",
-    "cmdSetupGuide": "نشر لوحة الدليل التفاعلية الدائمة في هذه القناة."
+    "cmdSetupGuide": "نشر لوحة الدليل التفاعلية الدائمة في هذه القناة.",
+    "btnWebsite": "الموقع",
+    "btnTopgg": "صوّت على Top.gg",
+    "btnInvite": "إضافة البوت"
   },
   "news": {
     "setupSuccess": "تم ربط أخبار وتحديثات Steam الرسمية للعبة ROB RUN بالقناة <#{channelId}>! (الرتبة: {role})",

@@ -56,7 +56,10 @@
     "cmdLanguage": "Changer la langue du serveur (8 langues).",
     "cmdSetupNews": "Activer, tester ou désactiver les patch notes Steam.",
     "cmdSetupWipe": "Configurer le compteur Federal Raid (7 jours) et alertes.",
-    "cmdSetupGuide": "Installer le panneau interactif du Guide dans ce salon."
+    "cmdSetupGuide": "Installer le panneau interactif du Guide dans ce salon.",
+    "btnWebsite": "Site Web",
+    "btnTopgg": "Voter sur Top.gg",
+    "btnInvite": "Ajouter le Bot"
   },
   "news": {
     "setupSuccess": "Les annonces et patch notes officiels ROB RUN sont liés à <#{channelId}> ! (Rôle : {role})",
