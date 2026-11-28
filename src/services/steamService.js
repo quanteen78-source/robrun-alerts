@@ -1,7 +1,8 @@
 import { config } from '../config.js';
 
 const STEAM_PLAYERS_URL = `https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=${config.steamAppId}`;
-const STEAM_NEWS_URL = `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${config.steamAppId}&count=5&maxlength=900&format=json`;
+// maxlength=0 returns full BBCode with intact line breaks (positive maxlength makes Steam strip newlines!)
+const STEAM_NEWS_URL = `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${config.steamAppId}&count=5&maxlength=0&format=json`;
 
 let lastKnownPlayerCount = null;
 
