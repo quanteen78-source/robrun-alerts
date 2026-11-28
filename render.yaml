@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: robrun-discord-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DEFAULT_LANG
+        value: tr
+      - key: STEAM_APP_ID
+        value: "4262460"

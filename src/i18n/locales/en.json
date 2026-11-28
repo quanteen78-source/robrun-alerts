@@ -1,0 +1,133 @@
+{
+  "_meta": {
+    "name": "English",
+    "nativeName": "English",
+    "emoji": "🇬🇧"
+  },
+  "common": {
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "notSet": "Not set",
+    "channel": "Channel",
+    "role": "Ping Role",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "adminOnly": "You need the **Manage Server** permission to use this.",
+    "unknownError": "Something went wrong. Please try again.",
+    "footer": "ROB RUN Alerts"
+  },
+  "setup": {
+    "title": "ROB RUN Alerts Setup Hub",
+    "desc": "Select your server language below and configure features right in **#{channel}** with one click.",
+    "currentLang": "Active Language",
+    "newsStatus": "Steam Patch Notes & News",
+    "wipeStatus": "Federal Raid (Wipe) Tracker",
+    "guideStatus": "Item / Map / Heist Guide Panel",
+    "selectLangPlaceholder": "Choose or change server language...",
+    "btnNewsHere": "Enable News Here",
+    "btnGuideHere": "Deploy Guide Panel Here",
+    "btnWipeModal": "Setup Wipe Tracker Here",
+    "btnDisableNews": "Disable News",
+    "btnDisableWipe": "Disable Wipe Tracker",
+    "wipeModalTitle": "Federal Raid (Wipe) Setup",
+    "wipeModalState": "Server / State Name (e.g. EU-14)",
+    "wipeModalDays": "Days Remaining (0 - 7)",
+    "wipeModalHours": "Hours Remaining (0 - 23)",
+    "wipeModalMinutes": "Minutes Remaining (0 - 59)",
+    "wipeInvalidTime": "Invalid time entered. Please enter valid numbers totaling at least 1 minute."
+  },
+  "language": {
+    "updated": "Server language updated to **{emoji} {name}**! Active panels have been refreshed.",
+    "current": "Current server language: **{emoji} {name}**"
+  },
+  "help": {
+    "title": "ROB RUN Alerts Help Menu",
+    "desc": "Here are all available bot commands and current server details.",
+    "generalTitle": "General Commands",
+    "adminTitle": "Admin Setup Commands",
+    "livePlayersLabel": "Live ROB RUN Players",
+    "cmdHelp": "Shows this help menu.",
+    "cmdGuideItem": "Look up weapons, armor, tools, valuables, and vehicles.",
+    "cmdGuideMap": "Inspect Looty Bay districts and global map hubs.",
+    "cmdGuideHeist": "View heist targets, required gear, and tips.",
+    "cmdSetup": "Interactive setup hub for language and all modules in this channel.",
+    "cmdLanguage": "Switch server language across 8 supported languages.",
+    "cmdSetupNews": "Enable, test, or disable automatic Steam patch notes.",
+    "cmdSetupWipe": "Configure the 7-day Federal Raid (Wipe) countdown and alerts.",
+    "cmdSetupGuide": "Deploy the permanent interactive Guide Panel in this channel."
+  },
+  "news": {
+    "setupSuccess": "Official ROB RUN Steam patch notes & news are now linked to <#{channelId}>! (Role: {role})",
+    "disabled": "Steam news & patch notes tracking has been disabled.",
+    "testSent": "Latest Steam announcement sent to this channel as a test.",
+    "noNewsFound": "No ROB RUN Steam announcements were found right now.",
+    "embedAuthor": "ROB RUN • Official Steam Announcement",
+    "readMore": "Read Full Post on Steam",
+    "publishedAt": "Published",
+    "feedLabel": "Source"
+  },
+  "wipe": {
+    "setupSuccess": "7-day Federal Raid (Wipe) countdown for **{state}** is now active in <#{channelId}>!",
+    "disabled": "Federal Raid (Wipe) tracker and alerts have been disabled.",
+    "panelTitle": "🚨 Federal Raid (Wipe) Countdown",
+    "stateLabel": "State / Server",
+    "regionLabel": "Region",
+    "remainingLabel": "Time Remaining",
+    "exactDateLabel": "Wipe Date",
+    "cycleProgressLabel": "7-Day Cycle Progress",
+    "autoRepeatLabel": "Auto-Repeat 7-Day Cycle",
+    "alertTitle": "🚨 Federal Raid (Wipe) Alert — {state}",
+    "alert24h": "**24 hours** left until the Federal Raid on **{state}**! Plan your final runs.",
+    "alert6h": "**6 hours** left until the Federal Raid on **{state}**!",
+    "alert1h": "**1 hour** left until the Federal Raid on **{state}**!",
+    "alert15m": "**15 minutes** left until the Federal Raid on **{state}**! Get ready!",
+    "alertNow": "🔥 **FEDERAL RAID (WIPE)** has started on **{state}**! Bases, cash, and weapons are resetting.",
+    "alertAutoRolled": "The next 7-day countdown has started automatically."
+  },
+  "guide": {
+    "panelTitle": "📘 ROB RUN — Item, Map & Heist Guide",
+    "panelDesc": "Pick a category below to inspect **weapons, armor, heist tools, map districts, and robbery targets**. Replies are visible only to you.",
+    "setupSuccess": "Interactive ROB RUN Guide Panel has been deployed in <#{channelId}>!",
+    "btnItems": "Items & Weapons",
+    "btnMaps": "Maps & Districts",
+    "btnHeists": "Heist Guide",
+    "selectItemPlaceholder": "Select an item to inspect...",
+    "selectMapPlaceholder": "Select a map location to inspect...",
+    "selectHeistPlaceholder": "Select a heist target to inspect...",
+    "chooseFromMenu": "Select an entry from the dropdown below to view full details:",
+    "notFound": "Entry not found in the database.",
+    "categoryLabel": "Category",
+    "tierLabel": "Tier",
+    "rarityLabel": "Rarity",
+    "locationLabel": "Location / District",
+    "requiredGearLabel": "Required Gear",
+    "riskLabel": "Risk Level",
+    "rewardLabel": "Expected Loot",
+    "drillTimeLabel": "Safe / Drill Time",
+    "tipLabel": "Pro Tip",
+    "districtsLabel": "Key Locations",
+    "highlightsLabel": "Key Highlights",
+    "categories": {
+      "weapon": "Weapon",
+      "armor": "Armor",
+      "tool": "Tool & Key",
+      "valuable": "Valuable",
+      "vehicle": "Vehicle"
+    },
+    "risks": {
+      "low": "🟢 Low",
+      "medium": "🟡 Medium",
+      "high": "🟠 High",
+      "extreme": "🔴 Extreme (Endgame)"
+    },
+    "rarities": {
+      "common": "Common",
+      "uncommon": "Uncommon",
+      "rare": "Rare",
+      "epic": "Epic",
+      "legendary": "Legendary",
+      "exotic": "Exotic"
+    }
+  }
+}

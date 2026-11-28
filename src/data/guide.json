@@ -1,0 +1,595 @@
+{
+  "items": [
+    {
+      "id": "kl-545",
+      "name": "KL-545",
+      "category": "weapon",
+      "tier": "Mk1 / Mk2 / Mk3",
+      "rarity": "rare",
+      "location": {
+        "tr": "Silah Dükkanı / Trade Laptop / Ganimet",
+        "en": "Gun Shop / Trade Laptop / Loot"
+      },
+      "description": {
+        "tr": "Erken ve orta oyunda en dengeli taarruz tüfeklerinden biri. Kontrollü geri tepmesiyle hem polis çatışmalarında hem baskınlarda güvenilirdir.",
+        "en": "One of the most reliable early-to-mid-game assault rifles. Balanced recoil makes it dependable in both police shootouts and raids."
+      },
+      "tip": {
+        "tr": "Mk2 ve Mk3 sürümlerine yükselterek orta menzil hasarını ciddi şekilde artırabilirsin.",
+        "en": "Upgrade through Mk2 and Mk3 tiers for significantly stronger mid-range performance."
+      }
+    },
+    {
+      "id": "sr-reaper",
+      "name": "SR Reaper",
+      "category": "weapon",
+      "tier": "Mk1 / Mk2 / Mk3",
+      "rarity": "epic",
+      "location": {
+        "tr": "Yüksek Seviye Ganimet / Üs Sevkiyatı",
+        "en": "High-Tier Loot / Base Shipment"
+      },
+      "description": {
+        "tr": "Yüksek hasarlı meta taarruz tüfeği. Banka ve Sanat Galerisi gibi kalabalık PvP bölgelerinde öne çıkar.",
+        "en": "High-damage meta assault rifle that excels in contested PvP zones like the Bank and Art Gallery."
+      },
+      "tip": {
+        "tr": "Büyük soygunlara giderken yedek şarjör ve zırh plakalarıyla birlikte taşı.",
+        "en": "Pair with extra ammo and armor plates when contesting endgame heists."
+      }
+    },
+    {
+      "id": "drm-14",
+      "name": "DRM-14",
+      "category": "weapon",
+      "tier": "Mk1 / Mk2 / Mk3",
+      "rarity": "epic",
+      "location": {
+        "tr": "Yüksek Seviye Ganimet / Trade Laptop",
+        "en": "High-Tier Loot / Trade Laptop"
+      },
+      "description": {
+        "tr": "Uzun menzilli yarı otomatik keskin nişancı tüfeği. Çatı kontrolü ve kaçış yollarını tutmak için idealdir.",
+        "en": "Long-range marksman rifle ideal for rooftop overwatch and covering getaway routes."
+      },
+      "tip": {
+        "tr": "Banka soygununda bir ekip arkadaşının dışarıdan polisleri DRM-14 ile baskılaması büyük avantaj sağlar.",
+        "en": "Have one crew member run overwatch outside the Bank to suppress approaching cops."
+      }
+    },
+    {
+      "id": "ap-scalar",
+      "name": "AP Scalar",
+      "category": "weapon",
+      "tier": "Mk1 / Mk2 / Mk3",
+      "rarity": "legendary",
+      "location": {
+        "tr": "Yüksek Riskli Kasalar / Üs Sevkiyatı",
+        "en": "High-Risk Safes / Base Shipment"
+      },
+      "description": {
+        "tr": "Çok yüksek atış hızına sahip üst düzey SMG. Bina içi yakın çatışmalarda rakipleri saniyeler içinde eritir.",
+        "en": "Top-tier high-RPM SMG that shreds opponents in close-quarters indoor firefights."
+      },
+      "tip": {
+        "tr": "Mermiyi hızlı tüketir; bina baskınından önce bol yedek mermi al.",
+        "en": "Burns through ammo quickly—pack extra magazines before breaching."
+      }
+    },
+    {
+      "id": "pdw90",
+      "name": "PDW90",
+      "category": "weapon",
+      "tier": "Loot Exclusive",
+      "rarity": "epic",
+      "location": {
+        "tr": "Yalnızca Ganimet (Kasalar / Yüksek Riskli Bölgeler)",
+        "en": "Loot-Exclusive (Safes / High-Risk Zones)"
+      },
+      "description": {
+        "tr": "Normal sevkiyatlardan açılamayan, yalnızca haritadan yağmalanabilen yüksek kapasiteli SMG.",
+        "en": "High-capacity SMG that cannot be unlocked through standard shipments and must be looted."
+      },
+      "tip": {
+        "tr": "Geniş şarjörü sayesinde aynı anda birden fazla oyuncuya karşı yakın mesafede çok etkilidir.",
+        "en": "Its large magazine lets you fight multiple targets indoors without reloading."
+      }
+    },
+    {
+      "id": "harris-500",
+      "name": "Harris 500",
+      "category": "weapon",
+      "tier": "Mk1 / Mk2 / Mk3",
+      "rarity": "uncommon",
+      "location": {
+        "tr": "Silah Dükkanı / Market Kasaları",
+        "en": "Gun Shop / Shop Loot"
+      },
+      "description": {
+        "tr": "Yakın mesafede ölümcül pompalı tüfek. Dar koridorlarda ve kapı tutarken oldukça etkilidir.",
+        "en": "Devastating close-range shotgun—great for holding doorways and tight interior corridors."
+      },
+      "tip": {
+        "tr": "Açık alanlarda etkisizdir; mutlaka ikincil bir tabanca veya takım desteğiyle kullan.",
+        "en": "Avoid open street duels; pair with a sidearm or teammate covering range."
+      }
+    },
+    {
+      "id": "lm-249-mk2",
+      "name": "LM 249 Mk2",
+      "category": "weapon",
+      "tier": "Mk2 (Exotic)",
+      "rarity": "exotic",
+      "location": {
+        "tr": "Parkside — Polis Merkezi Cephaneliği (Armory ID Card gerekir)",
+        "en": "Parkside — Police Station Armory (Requires Armory ID Card)"
+      },
+      "description": {
+        "tr": "200 mermilik şerit beslemeli egzotik hafif makineli tüfek (LMG). Normal sevkiyatlardan alınamaz.",
+        "en": "Exotic 200-round belt-fed LMG found in the Police Station Armory. Cannot be unlocked via standard shipments."
+      },
+      "tip": {
+        "tr": "Banka savunmasında ve konvoy pusularında durdurulamaz baskı ateşi sağlar.",
+        "en": "Unmatched suppressive fire during Bank Vault defenses and road ambushes."
+      }
+    },
+    {
+      "id": "bastion-armor",
+      "name": "Bastion Body Armor",
+      "category": "armor",
+      "tier": "Exotic",
+      "rarity": "exotic",
+      "location": {
+        "tr": "Endgame Kasaları / Polis Cephaneliği / Yüksek Riskli Soygunlar",
+        "en": "Endgame Vaults / Police Armory / High-Risk Heists"
+      },
+      "description": {
+        "tr": "Oyundaki en güçlü zırh. 100 zırh puanı ve gelen tüm hasarlara karşı ekstra %25 hasar azaltma sağlar.",
+        "en": "Best armor in ROB RUN: grants 100 armor points plus an intrinsic 25% damage reduction against incoming hits."
+      },
+      "tip": {
+        "tr": "Federal Raid (Wipe) öncesi büyük banka soygunlarına mutlaka bu zırhla çık.",
+        "en": "Save this for endgame Looty Bay Bank runs and high-stakes PvP."
+      }
+    },
+    {
+      "id": "mini-drill",
+      "name": "Mini Drill",
+      "category": "tool",
+      "tier": "Standard",
+      "rarity": "uncommon",
+      "location": {
+        "tr": "Üs Trade Laptop / Ekipman Dükkanı",
+        "en": "Base Trade Laptop / Equipment Shop"
+      },
+      "description": {
+        "tr": "Marketler, galeriler ve banka içindeki kilitli kasaları açmak için kullanılan taşınabilir matkap. Kasa başına yaklaşık 60 saniye sürer.",
+        "en": "Portable drill used to crack locked safes in stores, galleries, and vaults. Takes ~60 seconds per safe."
+      },
+      "tip": {
+        "tr": "Matkap çalışırken ses çıkarır; kapıyı ve kameraları mutlaka kontrol altında tut.",
+        "en": "Drilling is loud—watch entrances and disable alarms/cameras beforehand."
+      }
+    },
+    {
+      "id": "full-drill",
+      "name": "Full-Sized Drill",
+      "category": "tool",
+      "tier": "Legendary",
+      "rarity": "legendary",
+      "location": {
+        "tr": "Lenny's Motel Takas Kapısı (1 Dolu Action Camera + 2 Dolu USB Hacking Tool + $50,000)",
+        "en": "Lenny's Motel Barter Door (1 Filled Action Camera + 2 Filled USB Hacking Tools + $50,000)"
+      },
+      "description": {
+        "tr": "Looty Bay Bank ana kasasını açmak için gereken efsanevi ağır matkap. Kurulduğunda tüm şehre bildirim gider!",
+        "en": "Legendary heavy drill required to breach the Looty Bay Bank main vault. Deploying it triggers a city-wide alert!"
+      },
+      "tip": {
+        "tr": "Tek başına deneme; en az 3 kişilik tam ekipmanlı bir ekiple ve kaçış aracıyla git.",
+        "en": "Never run solo—bring a full geared crew and staged getaway vehicles."
+      }
+    },
+    {
+      "id": "glass-cutter",
+      "name": "Glass Cutter",
+      "category": "tool",
+      "tier": "Specialized",
+      "rarity": "rare",
+      "location": {
+        "tr": "Trade Laptop / Ekipman Ganimeti",
+        "en": "Trade Laptop / Equipment Loot"
+      },
+      "description": {
+        "tr": "Sanat Galerisi'ndeki (Art Gallery) cam vitrinleri (ör. BIG EGG #53) keserek içindeki yüksek değerli eserleri çalmanı sağlar.",
+        "en": "Cuts display cases inside the Art Gallery (including exotic exhibits like BIG EGG #53)."
+      },
+      "tip": {
+        "tr": "Sanat Galerisi'ne giderken yanına mutlaka Keycard ve Mini Drill de al.",
+        "en": "Bring a Keycard and Mini Drill alongside the Glass Cutter for a full Art Gallery clear."
+      }
+    },
+    {
+      "id": "jammer",
+      "name": "Signal Jammer",
+      "category": "tool",
+      "tier": "Specialized",
+      "rarity": "epic",
+      "location": {
+        "tr": "Yüksek Seviye Ganimet / Takas",
+        "en": "High-Tier Loot / Barter"
+      },
+      "description": {
+        "tr": "Sunny Beach'teki Grand Hotel'den egzotik Buletti Soltempra süper otomobilini çalmak için gereken sinyal kesici.",
+        "en": "Signal jammer required to steal the exotic Buletti Soltempra supercar from the Grand Hotel in Sunny Beach."
+      },
+      "tip": {
+        "tr": "Aracı çalmadan önce kaçış rotasını belirle; polisler Sunny Beach çıkışlarını hızla kapatabilir.",
+        "en": "Scout your escape route before triggering the jammer—cops quickly block Sunny Beach exits."
+      }
+    },
+    {
+      "id": "usb-hacking-tool",
+      "name": "USB Hacking Tool",
+      "category": "tool",
+      "tier": "Specialized",
+      "rarity": "rare",
+      "location": {
+        "tr": "Elektronik Dükkanları / Ofisler / Trade Laptop",
+        "en": "Electronics Stores / Offices / Trade Laptop"
+      },
+      "description": {
+        "tr": "Kilitli odalardaki bilgisayarları hackleyerek doldurulur. 2 adet dolu USB, Lenny's Motel'de Banka Matkabı (Full-Sized Drill) takası için şarttır.",
+        "en": "Charged by hacking computers inside locked rooms. Two filled USBs are required at Lenny's Motel to barter for the Full-Sized Drill."
+      },
+      "tip": {
+        "tr": "Dolu USB'leri ölmeden önce Lenny's Motel veya üs deponda güvene al.",
+        "en": "Stash filled USBs immediately so you don't lose progress to a PvP ambush."
+      }
+    },
+    {
+      "id": "big-egg-53",
+      "name": "BIG EGG #53",
+      "category": "valuable",
+      "tier": "Exotic",
+      "rarity": "exotic",
+      "location": {
+        "tr": "Parkside — Art Gallery (Glass Cutter gerekir)",
+        "en": "Parkside — Art Gallery (Requires Glass Cutter)"
+      },
+      "description": {
+        "tr": "Oyundaki en nadir ve en değerli egzotik koleksiyon parçalarından biri. Sanat Galerisi'ndeki vitrinden çıkar.",
+        "en": "One of the rarest and highest-value exotic collectibles in the game, housed inside the Art Gallery."
+      },
+      "tip": {
+        "tr": "Vitrini kestikten sonra vakit kaybetmeden doğrudan güvenli çıkışa yönel.",
+        "en": "Extract immediately after cutting the case—players camp gallery exits."
+      }
+    },
+    {
+      "id": "buletti-soltempra",
+      "name": "Buletti Soltempra",
+      "category": "vehicle",
+      "tier": "Exotic Supercar",
+      "rarity": "exotic",
+      "location": {
+        "tr": "Sunny Beach — Grand Hotel (Signal Jammer gerekir)",
+        "en": "Sunny Beach — Grand Hotel (Requires Signal Jammer)"
+      },
+      "description": {
+        "tr": "Yüksek son hıza sahip egzotik süper spor otomobil. Polis takiplerinden kaçmak için şehirdeki en hızlı kara araçlarından biridir.",
+        "en": "Exotic supercar with blistering top speed—one of the best land vehicles for outrunning police pursuits."
+      },
+      "tip": {
+        "tr": "Dar sokaklarda kontrolü zordur; ana caddeleri ve sahil bulvarını kullan.",
+        "en": "Stick to wide boulevards and coastal highways to maximize its speed advantage."
+      }
+    }
+  ],
+  "maps": [
+    {
+      "id": "downtown",
+      "name": "Looty Bay — Downtown",
+      "risk": "extreme",
+      "districts": {
+        "tr": "Looty Bay Bank, East Jewelry, Marketler, Eczaneler, Benzin İstasyonları, Silah & Ekipman Dükkanları",
+        "en": "Looty Bay Bank, East Jewelry, Convenience Stores, Pharmacies, Gas Stations, Gun & Equipment Shops"
+      },
+      "description": {
+        "tr": "Looty Bay şehrinin kalbi ve en yoğun PvP bölgesi. Oyunun en büyük hedefi olan Ana Banka bu bölgede yer alır.",
+        "en": "The beating heart of Looty Bay and highest-traffic PvP zone. Houses the endgame Looty Bay Bank."
+      },
+      "highlights": {
+        "tr": "• Hem başlangıç (East Jewelry, Marketler) hem endgame (Banka) hedeflerini barındırır.\n• Polis devriyeleri ve rakip çeteler burada çok sık bulunur.",
+        "en": "• Contains both starter targets (East Jewelry, Convenience Stores) and the endgame Bank.\n• Heavy police patrols and rival crews."
+      }
+    },
+    {
+      "id": "sunny-beach",
+      "name": "Looty Bay — Sunny Beach",
+      "risk": "high",
+      "districts": {
+        "tr": "Grand Hotel, Reef Hotel, Seasons Hotel, West Jewelry, Sunny Beach Electronics, Strip Club, Kafeler",
+        "en": "Grand Hotel, Reef Hotel, Seasons Hotel, West Jewelry, Sunny Beach Electronics, Strip Club, Cafés"
+      },
+      "description": {
+        "tr": "Lüks otellerin, teknoloji mağazalarının ve yüksek değerli hedeflerin bulunduğu sahil şeridi.",
+        "en": "Luxury coastal district packed with high-end hotels, electronics stores, and wealthy targets."
+      },
+      "highlights": {
+        "tr": "• Grand Hotel'de Jammer ile çalınabilen Buletti Soltempra aracı bulunur.\n• West Jewelry ve Sunny Beach Electronics hızlı nakit için mükemmeldir.",
+        "en": "• Grand Hotel houses the Buletti Soltempra supercar (requires Jammer).\n• West Jewelry & Electronics Store are great mid-game money makers."
+      }
+    },
+    {
+      "id": "parkside",
+      "name": "Looty Bay — Parkside",
+      "risk": "high",
+      "districts": {
+        "tr": "Police Station (Polis Merkezi), Art Gallery (Sanat Galerisi), Park Alanları",
+        "en": "Police Station, Art Gallery, Central Park Areas"
+      },
+      "description": {
+        "tr": "Yüksek güvenlikli devlet binalarının ve kültürel hedeflerin bulunduğu kritik bölge.",
+        "en": "High-security district containing government infrastructure and prime heist venues."
+      },
+      "highlights": {
+        "tr": "• Polis Merkezi cephaneliğinde egzotik LM 249 Mk2 bulunur (Armory ID Card gerekir).\n• Sanat Galerisi'nde Glass Cutter + Keycard ile egzotik eserler çalınabilir.",
+        "en": "• Police Station Armory spawns the exotic LM 249 Mk2 (requires Armory ID Card).\n• Art Gallery holds high-value exhibits like BIG EGG #53."
+      }
+    },
+    {
+      "id": "loraine-hills",
+      "name": "Looty Bay — Loraine Hills",
+      "risk": "medium",
+      "districts": {
+        "tr": "Noble's Mansion, Lüks Villalar, Yeşil Anahtar (Green Key) Kasa Noktaları",
+        "en": "Noble's Mansion, Upscale Cottages, Green-Key Safe Locations"
+      },
+      "description": {
+        "tr": "Şehrin daha sakin, malikanelerle dolu yerleşim bölgesi. Erken-orta oyun kasaları ve sessiz yağmalar için uygundur.",
+        "en": "Upscale residential hillside filled with mansions and quieter early-to-mid-game safe runs."
+      },
+      "highlights": {
+        "tr": "• Green Key ile açılan gizli kasalar bulunur.\n• Downtown'a kıyasla polis yoğunluğu daha düşüktür.",
+        "en": "• Features Green-Key safe spots and valuable residential loot.\n• Generally less congested than Downtown."
+      }
+    },
+    {
+      "id": "lennys-motel",
+      "name": "Lenny's Motel (Global Map Safe Hub)",
+      "risk": "low",
+      "districts": {
+        "tr": "Cash Stash (Nakit Deposu), Barter Door (Takas Kapısı), Rulet",
+        "en": "Cash Stash, Barter Door, Roulette"
+      },
+      "description": {
+        "tr": "Çöl dünya haritasındaki ana güvenli merkez. Soygunlar arasında nakdini sakladığın ve özel ekipman takası yaptığın nokta.",
+        "en": "Your main safe-zone hub on the global desert map for stashing cash and trading for endgame gear."
+      },
+      "highlights": {
+        "tr": "• Cash Stash: Ölünce tüm paranı kaybetmemek için nakdini burada sakla.\n• Barter Door: Banka Matkabı (Full-Sized Drill) takası buradan yapılır.",
+        "en": "• Cash Stash protects your bankroll between runs.\n• Barter Door is where you trade for the legendary Full-Sized Drill."
+      }
+    },
+    {
+      "id": "prison-sales",
+      "name": "Prison & Sales Center",
+      "risk": "low",
+      "districts": {
+        "tr": "Hapishane (Prison), Satış Merkezi (Sales Center), Global Harita Kısayolları",
+        "en": "Prison, Sales Center, Global Map Hubs"
+      },
+      "description": {
+        "tr": "Polise yakalandığında ceza süreni geçirdiğin Hapishane ve ilerleme/paket işlemlerini yönettiğin Satış Merkezi.",
+        "en": "Prison handles busted penalties and Authority conversion during Federal Raids; Sales Center manages progression hubs."
+      },
+      "highlights": {
+        "tr": "• 7 günlük Federal Raid (Wipe) gerçekleştiğinde ilerlemen Prison Time ve Authority puanına dönüşür.\n• Kozmetik ve karakter adın Wipe sonrası korunur.",
+        "en": "• During the 7-day Federal Raid, your progress converts into Prison Time and Authority.\n• Cosmetics and character identity persist across wipes."
+      }
+    }
+  ],
+  "heists": [
+    {
+      "id": "jewelry-stores",
+      "name": "Jewelry Stores (East & West)",
+      "location": {
+        "tr": "Downtown (East) & Sunny Beach (West)",
+        "en": "Downtown (East) & Sunny Beach (West)"
+      },
+      "risk": "low",
+      "requiredGear": {
+        "tr": "Özel ekipman gerekmez (Büyük çanta önerilir)",
+        "en": "No specialized gear required (Large bag recommended)"
+      },
+      "drillTime": {
+        "tr": "Matkap gerekmez (Anında vitrin yağması)",
+        "en": "No drill needed (Instant showcase grab)"
+      },
+      "reward": {
+        "tr": "Hızlı mücevher ve yüksek değerli küçük eşyalar",
+        "en": "Fast jewelry and high-value compact loot"
+      },
+      "tip": {
+        "tr": "Yeni başlayanlar için en iyi soygun! Dışarıdaki alarmı keserek veya sivilleri kontrol ederek polis seviyesini düşük tut.",
+        "en": "Best beginner heist! Cut external alarms and manage civilians to keep your wanted level low."
+      }
+    },
+    {
+      "id": "convenience-pharmacy",
+      "name": "Convenience Stores & Pharmacies",
+      "location": {
+        "tr": "Downtown & Şehir Geneli",
+        "en": "Downtown & Citywide"
+      },
+      "risk": "low",
+      "requiredGear": {
+        "tr": "Opsiyonel: Mini Drill (Kilitli kasalar için)",
+        "en": "Optional: Mini Drill (for locked back-room safes)"
+      },
+      "drillTime": {
+        "tr": "~60 saniye (Kasa varsa)",
+        "en": "~60 seconds (if safe is present)"
+      },
+      "reward": {
+        "tr": "Yazar kasa nakdi, tıbbi malzemeler ve küçük kasa ganimeti",
+        "en": "Register cash, medical supplies, and small safe loot"
+      },
+      "tip": {
+        "tr": "Solo oyuncular için hızlı ve düşük riskli başlangıç parası toplama rotasıdır.",
+        "en": "Fast, low-risk starter cash route for solo players."
+      }
+    },
+    {
+      "id": "electronics-store",
+      "name": "Sunny Beach Electronics",
+      "location": {
+        "tr": "Sunny Beach",
+        "en": "Sunny Beach"
+      },
+      "risk": "medium",
+      "requiredGear": {
+        "tr": "Geniş Çanta + Opsiyonel Mini Drill",
+        "en": "Large Bag + Optional Mini Drill"
+      },
+      "drillTime": {
+        "tr": "~60 saniye (Kasa için)",
+        "en": "~60 seconds (for safe)"
+      },
+      "reward": {
+        "tr": "Laptoplar, oyun konsolları, yüksek değerli elektronikler & USB parçaları",
+        "en": "Laptops, gaming consoles, high-value tech & USB items"
+      },
+      "tip": {
+        "tr": "Eşyalar çok yer kaplar; arabanı kapıya yakın park edip hızlı yükleme yap.",
+        "en": "Tech loot is bulky—park your getaway car close for quick loading."
+      }
+    },
+    {
+      "id": "loraine-mansions",
+      "name": "Loraine Hills Mansions (Noble's Mansion)",
+      "location": {
+        "tr": "Loraine Hills",
+        "en": "Loraine Hills"
+      },
+      "risk": "medium",
+      "requiredGear": {
+        "tr": "Green Key + Mini Drill",
+        "en": "Green Key + Mini Drill"
+      },
+      "drillTime": {
+        "tr": "~60 saniye / kasa",
+        "en": "~60 seconds / safe"
+      },
+      "reward": {
+        "tr": "Değerli antika eşyalar, nakit ve orta seviye silah/ekipman",
+        "en": "Valuable collectibles, cash, and mid-tier gear"
+      },
+      "tip": {
+        "tr": "Şehir merkezine göre daha az polis gelir ancak diğer yağmacılara karşı bahçe girişlerini gözetle.",
+        "en": "Lower cop density than Downtown, but watch garden sightlines for rival looters."
+      }
+    },
+    {
+      "id": "art-gallery",
+      "name": "Art Gallery Heist",
+      "location": {
+        "tr": "Parkside",
+        "en": "Parkside"
+      },
+      "risk": "high",
+      "requiredGear": {
+        "tr": "Glass Cutter + Keycard + Mini Drill",
+        "en": "Glass Cutter + Keycard + Mini Drill"
+      },
+      "drillTime": {
+        "tr": "~60 saniye (Arka oda kasaları)",
+        "en": "~60 seconds (Back-room safes)"
+      },
+      "reward": {
+        "tr": "BIG EGG #53, egzotik sanat eserleri ve yüksek nakit",
+        "en": "BIG EGG #53, exotic art pieces, and high cash payouts"
+      },
+      "tip": {
+        "tr": "Polis Merkezi'ne çok yakın! 2-3 kişilik ekiple girip çıkış araçlarını önceden konumlandırın.",
+        "en": "Very close to the Police Station! Run with 2–3 players and stage getaway cars."
+      }
+    },
+    {
+      "id": "grand-hotel",
+      "name": "Grand Hotel Supercar Heist",
+      "location": {
+        "tr": "Sunny Beach",
+        "en": "Sunny Beach"
+      },
+      "risk": "high",
+      "requiredGear": {
+        "tr": "Signal Jammer + Orta/Üst Seviye Silah",
+        "en": "Signal Jammer + Mid/High-Tier Weapons"
+      },
+      "drillTime": {
+        "tr": "Jammer kurulum ve kilit kırma süresi",
+        "en": "Jammer deployment & bypass sequence"
+      },
+      "reward": {
+        "tr": "Buletti Soltempra (Egzotik Süper Otomobil) + Otel ganimetleri",
+        "en": "Buletti Soltempra (Exotic Supercar) + Luxury hotel loot"
+      },
+      "tip": {
+        "tr": "Jammer aktifken oyuncular bölgeye akın eder; bir sürücü aracın başında hazır beklesin.",
+        "en": "Expect PvP once the jammer activates—keep a dedicated driver ready."
+      }
+    },
+    {
+      "id": "police-armory",
+      "name": "Police Station Armory",
+      "location": {
+        "tr": "Parkside",
+        "en": "Parkside"
+      },
+      "risk": "high",
+      "requiredGear": {
+        "tr": "Armory ID Card + Ağır Zırh + Yakın Mesafe Silahı",
+        "en": "Armory ID Card + Heavy Armor + CQB Weapons"
+      },
+      "drillTime": {
+        "tr": "Kartlı giriş + hızlı yağma",
+        "en": "Keycard breach + rapid extraction"
+      },
+      "reward": {
+        "tr": "LM 249 Mk2 (Exotic LMG), zırhlar ve taktik silahlar",
+        "en": "LM 249 Mk2 (Exotic LMG), top-tier armor, and tactical weapons"
+      },
+      "tip": {
+        "tr": "Polis oyuncularının doğma ve toplanma noktasıdır; hızlı girip cephaneliği temizleyip hemen kaçın.",
+        "en": "Cop players frequent this building—breach fast, grab the armory loot, and bail."
+      }
+    },
+    {
+      "id": "looty-bay-bank",
+      "name": "Looty Bay Bank Vault (Endgame)",
+      "location": {
+        "tr": "Downtown",
+        "en": "Downtown"
+      },
+      "risk": "extreme",
+      "requiredGear": {
+        "tr": "Full-Sized Drill + Mini Drills + Bastion/Heavy Armor + Tam Ekip (3+ kişi)",
+        "en": "Full-Sized Drill + Mini Drills + Bastion/Heavy Armor + Full Crew (3+)"
+      },
+      "drillTime": {
+        "tr": "Uzun Ana Kasa Delme (Tüm Şehirde Alarm Çalar!) + İç Kasalar (60sn)",
+        "en": "Extended Main Vault Drill (City-Wide Alert!) + Inner Safes (60s)"
+      },
+      "reward": {
+        "tr": "Altın külçeler, banka para çuvalları ve oyundaki en yüksek ganimet",
+        "en": "Gold bars, bank money bags, and the biggest payout in ROB RUN"
+      },
+      "tip": {
+        "tr": "Full-Sized Drill kurulduğu an tüm sunucu haberdar olur! Dışarıda gözcü (DRM-14) ve içeride kapı savunması (AP Scalar / LM 249) kurun.",
+        "en": "Deploying the main drill alerts the entire server! Run exterior sniper overwatch and tight interior chokepoint defense."
+      }
+    }
+  ]
+}

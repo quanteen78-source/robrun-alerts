@@ -1,0 +1,19 @@
+{
+  "name": "robrun-discord-bot",
+  "version": "1.0.0",
+  "description": "Multi-language Discord bot for ROB RUN (Steam live player count, auto patch notes, 7-day Federal Raid wipe tracker, interactive item/map/heist guide) ready for Render.com.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.1"
+  }
+}

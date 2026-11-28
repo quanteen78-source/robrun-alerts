@@ -1,0 +1,133 @@
+{
+  "_meta": {
+    "name": "Russian",
+    "nativeName": "Русский",
+    "emoji": "🇷🇺"
+  },
+  "common": {
+    "enabled": "Включено",
+    "disabled": "Выключено",
+    "notSet": "Не настроено",
+    "channel": "Канал",
+    "role": "Роль для уведомлений",
+    "none": "Нет",
+    "yes": "Да",
+    "no": "Нет",
+    "adminOnly": "Для этого действия требуется право **Управление сервером**.",
+    "unknownError": "Произошла ошибка. Попробуйте ещё раз.",
+    "footer": "ROB RUN Alerts"
+  },
+  "setup": {
+    "title": "Центр настройки ROB RUN Alerts",
+    "desc": "Выберите язык сервера ниже и настройте функции прямо в канале **#{channel}** одним нажатием.",
+    "currentLang": "Текущий язык",
+    "newsStatus": "Патчноуты и новости Steam",
+    "wipeStatus": "Таймер Federal Raid (Вайп)",
+    "guideStatus": "Панель гайда (Предметы / Карты / Ограбления)",
+    "selectLangPlaceholder": "Выбрать или сменить язык сервера...",
+    "btnNewsHere": "Включить новости здесь",
+    "btnGuideHere": "Установить гайд здесь",
+    "btnWipeModal": "Настроить вайп здесь",
+    "btnDisableNews": "Отключить новости",
+    "btnDisableWipe": "Отключить вайп",
+    "wipeModalTitle": "Настройка Federal Raid (Вайп)",
+    "wipeModalState": "Название сервера / State (напр. EU-14)",
+    "wipeModalDays": "Осталось дней (0 - 7)",
+    "wipeModalHours": "Осталось часов (0 - 23)",
+    "wipeModalMinutes": "Осталось минут (0 - 59)",
+    "wipeInvalidTime": "Некорректное время. Укажите минимум 1 минуту."
+  },
+  "language": {
+    "updated": "Язык сервера изменён на **{emoji} {name}**! Активные панели обновлены.",
+    "current": "Текущий язык сервера: **{emoji} {name}**"
+  },
+  "help": {
+    "title": "Справка ROB RUN Alerts",
+    "desc": "Список всех доступных команд и текущие данные сервера.",
+    "generalTitle": "Общие команды",
+    "adminTitle": "Команды настройки (Админ)",
+    "livePlayersLabel": "Игроков ROB RUN онлайн",
+    "cmdHelp": "Показывает это меню помощи.",
+    "cmdGuideItem": "Поиск оружия, брони, инструментов и транспорта.",
+    "cmdGuideMap": "Просмотр районов Looty Bay и локаций карты.",
+    "cmdGuideHeist": "Цели ограблений, нужное снаряжение и советы.",
+    "cmdSetup": "Интерактивный центр настройки языка и модулей в этом канале.",
+    "cmdLanguage": "Сменить язык сервера (8 языков).",
+    "cmdSetupNews": "Включить, проверить или отключить новости Steam.",
+    "cmdSetupWipe": "Настроить 7-дневный таймер Federal Raid (Вайп) и уведомления.",
+    "cmdSetupGuide": "Установить постоянную панель гайда в этом канале."
+  },
+  "news": {
+    "setupSuccess": "Официальные новости и патчноуты ROB RUN из Steam подключены к <#{channelId}>! (Роль: {role})",
+    "disabled": "Отслеживание новостей Steam отключено.",
+    "testSent": "Последняя новость Steam отправлена в этот канал для проверки.",
+    "noNewsFound": "Сейчас в Steam не найдено новостей по ROB RUN.",
+    "embedAuthor": "ROB RUN • Официальная новость Steam",
+    "readMore": "Читать полностью в Steam",
+    "publishedAt": "Опубликовано",
+    "feedLabel": "Источник"
+  },
+  "wipe": {
+    "setupSuccess": "7-дневный таймер Federal Raid (Вайп) для **{state}** установлен в <#{channelId}>!",
+    "disabled": "Таймер и уведомления Federal Raid (Вайп) отключены.",
+    "panelTitle": "🚨 Отсчёт до Federal Raid (Вайп)",
+    "stateLabel": "Сервер / State",
+    "regionLabel": "Регион",
+    "remainingLabel": "Осталось",
+    "exactDateLabel": "Дата вайпа",
+    "cycleProgressLabel": "Прогресс 7-дневного цикла",
+    "autoRepeatLabel": "Автоповтор каждые 7 дней",
+    "alertTitle": "🚨 Уведомление о Federal Raid (Вайп) — {state}",
+    "alert24h": "До Federal Raid на **{state}** осталось **24 часа**!",
+    "alert6h": "До Federal Raid на **{state}** осталось **6 часов**!",
+    "alert1h": "До Federal Raid на **{state}** остался **1 час**!",
+    "alert15m": "До Federal Raid на **{state}** осталось **15 минут**! Приготовьтесь!",
+    "alertNow": "🔥 На **{state}** начался **FEDERAL RAID (ВАЙП)**! Базы, деньги и оружие сбрасываются.",
+    "alertAutoRolled": "Новый 7-дневный цикл запущен автоматически."
+  },
+  "guide": {
+    "panelTitle": "📘 ROB RUN — Гайд по предметам, картам и ограблениям",
+    "panelDesc": "Выберите категорию ниже, чтобы посмотреть **оружие, броню, инструменты, районы карты и цели ограблений**. Ответы видны только вам.",
+    "setupSuccess": "Интерактивная панель гайда ROB RUN установлена в <#{channelId}>!",
+    "btnItems": "Предметы и оружие",
+    "btnMaps": "Карты и районы",
+    "btnHeists": "Гайд по ограблениям",
+    "selectItemPlaceholder": "Выберите предмет...",
+    "selectMapPlaceholder": "Выберите локацию на карте...",
+    "selectHeistPlaceholder": "Выберите цель ограбления...",
+    "chooseFromMenu": "Выберите запись из списка ниже, чтобы увидеть подробности:",
+    "notFound": "Запись не найдена в базе данных.",
+    "categoryLabel": "Категория",
+    "tierLabel": "Уровень (Tier)",
+    "rarityLabel": "Редкость",
+    "locationLabel": "Локация / Район",
+    "requiredGearLabel": "Нужное снаряжение",
+    "riskLabel": "Уровень риска",
+    "rewardLabel": "Ожидаемая добыча",
+    "drillTimeLabel": "Время взлома / дрели",
+    "tipLabel": "Совет",
+    "districtsLabel": "Ключевые точки",
+    "highlightsLabel": "Особенности",
+    "categories": {
+      "weapon": "Оружие",
+      "armor": "Броня",
+      "tool": "Инструмент / Ключ",
+      "valuable": "Ценность",
+      "vehicle": "Транспорт"
+    },
+    "risks": {
+      "low": "🟢 Низкий",
+      "medium": "🟡 Средний",
+      "high": "🟠 Высокий",
+      "extreme": "🔴 Экстремальный"
+    },
+    "rarities": {
+      "common": "Обычный",
+      "uncommon": "Необычный",
+      "rare": "Редкий",
+      "epic": "Эпический",
+      "legendary": "Легендарный",
+      "exotic": "Экзотический"
+    }
+  }
+}

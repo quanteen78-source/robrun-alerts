@@ -1,0 +1,133 @@
+{
+  "_meta": {
+    "name": "French",
+    "nativeName": "Français",
+    "emoji": "🇫🇷"
+  },
+  "common": {
+    "enabled": "Activé",
+    "disabled": "Désactivé",
+    "notSet": "Non configuré",
+    "channel": "Salon",
+    "role": "Rôle à mentionner",
+    "none": "Aucun",
+    "yes": "Oui",
+    "no": "Non",
+    "adminOnly": "Tu dois avoir la permission **Gérer le serveur** pour effectuer cette action.",
+    "unknownError": "Une erreur est survenue. Merci de réessayer.",
+    "footer": "ROB RUN Alerts"
+  },
+  "setup": {
+    "title": "Centre de Configuration ROB RUN Alerts",
+    "desc": "Choisis la langue du serveur ci-dessous et configure les modules directement dans **#{channel}** en un clic.",
+    "currentLang": "Langue active",
+    "newsStatus": "Patch Notes & Annonces Steam",
+    "wipeStatus": "Compteur Federal Raid (Wipe)",
+    "guideStatus": "Panneau Guide (Items / Cartes / Braquages)",
+    "selectLangPlaceholder": "Choisir ou changer la langue du serveur...",
+    "btnNewsHere": "Activer les News ici",
+    "btnGuideHere": "Installer le Guide ici",
+    "btnWipeModal": "Configurer le Wipe ici",
+    "btnDisableNews": "Désactiver les News",
+    "btnDisableWipe": "Désactiver le Wipe",
+    "wipeModalTitle": "Configuration Federal Raid (Wipe)",
+    "wipeModalState": "Nom du Serveur / State (ex: EU-14)",
+    "wipeModalDays": "Jours restants (0 - 7)",
+    "wipeModalHours": "Heures restantes (0 - 23)",
+    "wipeModalMinutes": "Minutes restantes (0 - 59)",
+    "wipeInvalidTime": "Durée invalide. Merci d'entrer un total d'au moins 1 minute."
+  },
+  "language": {
+    "updated": "Langue du serveur définie sur **{emoji} {name}** ! Les panneaux actifs ont été mis à jour.",
+    "current": "Langue actuelle du serveur : **{emoji} {name}**"
+  },
+  "help": {
+    "title": "Menu d'aide ROB RUN Alerts",
+    "desc": "Voici toutes les commandes disponibles et les infos du serveur.",
+    "generalTitle": "Commandes générales",
+    "adminTitle": "Commandes d'administration",
+    "livePlayersLabel": "Joueurs ROB RUN en ligne",
+    "cmdHelp": "Affiche ce menu d'aide.",
+    "cmdGuideItem": "Rechercher des armes, armures, outils et véhicules.",
+    "cmdGuideMap": "Consulter les quartiers de Looty Bay et zones clés.",
+    "cmdGuideHeist": "Voir les cibles de braquage, l'équipement et les astuces.",
+    "cmdSetup": "Centre de configuration interactif dans ce salon.",
+    "cmdLanguage": "Changer la langue du serveur (8 langues).",
+    "cmdSetupNews": "Activer, tester ou désactiver les patch notes Steam.",
+    "cmdSetupWipe": "Configurer le compteur Federal Raid (7 jours) et alertes.",
+    "cmdSetupGuide": "Installer le panneau interactif du Guide dans ce salon."
+  },
+  "news": {
+    "setupSuccess": "Les annonces et patch notes officiels ROB RUN sont liés à <#{channelId}> ! (Rôle : {role})",
+    "disabled": "Le suivi des annonces Steam a été désactivé.",
+    "testSent": "La dernière annonce Steam a été envoyée dans ce salon pour test.",
+    "noNewsFound": "Aucune annonce Steam ROB RUN trouvée pour le moment.",
+    "embedAuthor": "ROB RUN • Annonce Officielle Steam",
+    "readMore": "Lire l'article complet sur Steam",
+    "publishedAt": "Publié le",
+    "feedLabel": "Source"
+  },
+  "wipe": {
+    "setupSuccess": "Le compte à rebours Federal Raid (7 jours) pour **{state}** est actif dans <#{channelId}> !",
+    "disabled": "Le suivi et les alertes Federal Raid (Wipe) ont été désactivés.",
+    "panelTitle": "🚨 Compte à rebours Federal Raid (Wipe)",
+    "stateLabel": "State / Serveur",
+    "regionLabel": "Région",
+    "remainingLabel": "Temps restant",
+    "exactDateLabel": "Date du Wipe",
+    "cycleProgressLabel": "Progression du cycle (7 jours)",
+    "autoRepeatLabel": "Relance auto (7 jours)",
+    "alertTitle": "🚨 Alerte Federal Raid (Wipe) — {state}",
+    "alert24h": "Plus que **24 heures** avant le Federal Raid sur **{state}** !",
+    "alert6h": "Plus que **6 heures** avant le Federal Raid sur **{state}** !",
+    "alert1h": "Plus qu'**1 heure** avant le Federal Raid sur **{state}** !",
+    "alert15m": "Plus que **15 minutes** avant le Federal Raid sur **{state}** ! Préparez-vous !",
+    "alertNow": "🔥 Le **FEDERAL RAID (WIPE)** commence sur **{state}** ! Bases, cash et armes sont réinitialisés.",
+    "alertAutoRolled": "Le nouveau cycle de 7 jours a démarré automatiquement."
+  },
+  "guide": {
+    "panelTitle": "📘 ROB RUN — Guide Objets, Cartes & Braquages",
+    "panelDesc": "Sélectionne une catégorie ci-dessous pour consulter les **armes, armures, outils, quartiers et cibles de braquage**. Les réponses sont privées.",
+    "setupSuccess": "Le panneau interactif du Guide ROB RUN a été déployé dans <#{channelId}> !",
+    "btnItems": "Objets & Armes",
+    "btnMaps": "Cartes & Quartiers",
+    "btnHeists": "Guide Braquages",
+    "selectItemPlaceholder": "Choisis un objet à consulter...",
+    "selectMapPlaceholder": "Choisis une zone de la carte...",
+    "selectHeistPlaceholder": "Choisis une cible de braquage...",
+    "chooseFromMenu": "Sélectionne une entrée dans la liste ci-dessous :",
+    "notFound": "Élément introuvable dans la base de données.",
+    "categoryLabel": "Catégorie",
+    "tierLabel": "Palier (Tier)",
+    "rarityLabel": "Rareté",
+    "locationLabel": "Lieu / Quartier",
+    "requiredGearLabel": "Équipement requis",
+    "riskLabel": "Niveau de risque",
+    "rewardLabel": "Butin estimé",
+    "drillTimeLabel": "Temps de perçage",
+    "tipLabel": "Astuce",
+    "districtsLabel": "Points d'intérêt",
+    "highlightsLabel": "Points clés",
+    "categories": {
+      "weapon": "Arme",
+      "armor": "Armure",
+      "tool": "Outil & Clé",
+      "valuable": "Objet de valeur",
+      "vehicle": "Véhicule"
+    },
+    "risks": {
+      "low": "🟢 Faible",
+      "medium": "🟡 Moyen",
+      "high": "🟠 Élevé",
+      "extreme": "🔴 Extrême (Endgame)"
+    },
+    "rarities": {
+      "common": "Commun",
+      "uncommon": "Peu commun",
+      "rare": "Rare",
+      "epic": "Épique",
+      "legendary": "Légendaire",
+      "exotic": "Exotique"
+    }
+  }
+}
