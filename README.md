@@ -53,17 +53,11 @@
 
 ---
 
-## 🚀 Self-Hosting on Render.com
+## ⚡ Quick Start
 
-1. Fork or clone this repository and connect it to a **Render Web Service** (`Runtime: Node`, `Build: npm install`, `Start: npm start`, `Health Check: /health`).
-2. Configure environment variables (see [.env.example](./.env.example)):
-   * `DISCORD_TOKEN` — Discord Bot Token
-   * `DISCORD_CLIENT_ID` — Discord Application ID
-   * `DATABASE_URL` — PostgreSQL connection string *(recommended for persistent guild settings; falls back to local JSON if omitted)*
-   * `GEMINI_API_KEY` or `DEEPL_API_KEY` — Optional API key for reliable cloud news translation
-   * `DEFAULT_LANG` — Default language for new servers (`en`, `tr`, `ar`, `fr`, `ru`, `de`, `es`, `pt`)
-   * `STEAM_APP_ID` — `4262460`
-   * `ENABLE_MESSAGE_RELAY` — Set `true` only after enabling **Message Content Intent** in Discord Developer Portal
+1. Click **[Add to Discord](https://discord.com/oauth2/authorize?client_id=1576222345520091377&permissions=216064&integration_type=0&scope=bot+applications.commands)** to invite **ROB RUN Alerts** to your server.
+2. Go to any channel and run **`/setup`** to pick your language and enable News, Wipe Tracker, or the Interactive Guide Panel in one click.
+3. Run **`/help`** or **`/status`** anytime to check commands and live server status!
 
 ---
 
