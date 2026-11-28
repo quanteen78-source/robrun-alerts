@@ -73,18 +73,57 @@ async function translateWithDeepL(text, targetLang) {
   return out;
 }
 
-const GEMINI_MODELS = ['gemini-flash-latest', 'gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+let cachedGeminiModels = null;
+
+async function discoverGeminiModels(key) {
+  if (Array.isArray(cachedGeminiModels) && cachedGeminiModels.length > 0) {
+    return cachedGeminiModels;
+  }
+
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(key)}`, {
+    signal: AbortSignal.timeout(10000),
+  });
+  if (!res.ok) {
+    throw new Error(`Gemini models.list HTTP ${res.status}`);
+  }
+
+  const data = await res.json();
+  const list = Array.isArray(data?.models) ? data.models : [];
+
+  const badPatterns = /embed|aqa|imagen|veo|tts|audio|live|image|vision|robotics|computer|learnlm|gemma|bisect|001$/i;
+  const usable = list
+    .filter(
+      (m) =>
+        Array.isArray(m.supportedGenerationMethods) &&
+        m.supportedGenerationMethods.includes('generateContent') &&
+        typeof m.name === 'string' &&
+        m.name.includes('gemini') &&
+        !badPatterns.test(m.name)
+    )
+    .map((m) => m.name.replace(/^models\//, ''));
+
+  // Prefer Flash models (fast & free-tier friendly), newest first
+  const flashModels = usable.filter((name) => name.includes('flash')).sort().reverse();
+  const otherModels = usable.filter((name) => !name.includes('flash')).sort().reverse();
+
+  cachedGeminiModels = [...flashModels, ...otherModels].slice(0, 6);
+  console.log(`[Translate] Discovered Gemini models: ${cachedGeminiModels.join(', ') || 'none'}`);
+  return cachedGeminiModels;
+}
 
 async function translateWithGemini(text, targetLang) {
   const key = config.geminiApiKey;
   if (!key) throw new Error('GEMINI_API_KEY not set');
 
   const langName = LANG_NAMES[targetLang] || targetLang;
-  let lastErr = new Error('No Gemini model succeeded');
+  const models = await discoverGeminiModels(key);
+  if (!models.length) throw new Error('No usable Gemini generateContent models found');
 
-  for (const model of GEMINI_MODELS) {
+  const modelErrors = [];
+
+  for (const model of models) {
     try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`;
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`;
       const res = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -102,17 +141,23 @@ async function translateWithGemini(text, targetLang) {
         signal: AbortSignal.timeout(12000),
       });
 
-      if (!res.ok) throw new Error(`Gemini(${model}) HTTP ${res.status}`);
+      if (!res.ok) {
+        const errText = await res.text().catch(() => '');
+        throw new Error(`Gemini(${model}) HTTP ${res.status}${errText ? ` ${errText.slice(0, 80)}` : ''}`);
+      }
       const data = await res.json();
       const out = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
       if (!out) throw new Error(`Empty Gemini(${model}) translation`);
+
+      // Pin winning model first for future calls
+      cachedGeminiModels = [model, ...models.filter((m) => m !== model)];
       return out;
     } catch (err) {
-      lastErr = err;
+      modelErrors.push(err.message);
     }
   }
 
-  throw lastErr;
+  throw new Error(modelErrors.join(' ; '));
 }
 
 async function translateWithLingva(text, targetLang) {
