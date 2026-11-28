@@ -31,7 +31,7 @@
 * **🔄 Official Discord Announcement Relay:** Optionally auto-translate official ROB RUN Discord maintenance/restart posts from a Followed channel directly into your server's news channel.
 * **📘 Interactive Item, Map & Heist Guide:** Deploy a permanent button-driven Guide Panel in any channel (private ephemeral replies) plus autocomplete `/guide` search for weapons, armor, heist tools, Looty Bay districts, and targets.
 * **🚨 7-Day Federal Raid (Wipe) Tracker:** Optional per-server live State countdown with progress bar and automated 24h / 6h / 1h / 15m / Wipe reminders.
-* **🌐 8 Languages Supported:** 🇬🇧 English, 🇹🇷 Türkçe, 🇸🇦 العربية, 🇫🇷 Français, 🇷🇺 Русский, 🇩🇪 Deutsch, 🇪🇸 Español, 🇧🇷 Português.
+* **🌐 8 Languages Supported:**  English,  Türkçe,  العربية,  Français,  Русский,  Deutsch,  Español,  Português.
 
 ---
 
