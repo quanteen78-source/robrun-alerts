@@ -3,19 +3,30 @@ import { config } from '../config.js';
 import { store } from '../storage/store.js';
 import { t } from '../i18n/index.js';
 import { fetchLatestNews, cleanSteamMarkup } from './steamService.js';
+import { translateText } from './translateService.js';
 
 let timer = null;
 
-export function buildNewsEmbed(newsItem, lang) {
-  const summary = cleanSteamMarkup(newsItem.contents, 1200) || newsItem.title;
+export async function buildNewsEmbed(newsItem, lang) {
+  const rawTitle = newsItem.title?.slice(0, 256) || 'ROB RUN Update';
+  const rawSummary = cleanSteamMarkup(newsItem.contents, 1200) || rawTitle;
   const publishedUnix = Number(newsItem.date) || Math.floor(Date.now() / 1000);
+
+  const [translatedTitle, translatedSummary] = await Promise.all([
+    translateText(rawTitle, lang, newsItem.gid ? `news_title_${newsItem.gid}` : null),
+    translateText(rawSummary, lang, newsItem.gid ? `news_body_${newsItem.gid}` : null),
+  ]);
+
+  const safeTitle = (translatedTitle || rawTitle).slice(0, 256);
+  const safeSummary = (translatedSummary || rawSummary).slice(0, 3500);
+  const postUrl = newsItem.url || `https://store.steampowered.com/app/${config.steamAppId}`;
 
   return new EmbedBuilder()
     .setColor(0xf59e0b)
     .setAuthor({ name: t(lang, 'news.embedAuthor') })
-    .setTitle(newsItem.title?.slice(0, 256) || 'ROB RUN Update')
-    .setURL(newsItem.url || `https://store.steampowered.com/app/${config.steamAppId}`)
-    .setDescription(`${summary}\n\n🔗 [${t(lang, 'news.readMore')}](${newsItem.url})`)
+    .setTitle(safeTitle)
+    .setURL(postUrl)
+    .setDescription(`${safeSummary}\n\n🔗 [${t(lang, 'news.readMore')}](${postUrl})`)
     .addFields(
       { name: t(lang, 'news.publishedAt'), value: `<t:${publishedUnix}:F> (<t:${publishedUnix}:R>)`, inline: true },
       { name: t(lang, 'news.feedLabel'), value: newsItem.feedlabel || 'Steam', inline: true }
@@ -64,7 +75,7 @@ export async function pollAndBroadcastNews(client) {
       if (!channel || !channel.isTextBased()) continue;
 
       for (const item of toSend) {
-        const embed = buildNewsEmbed(item, guildCfg.language);
+        const embed = await buildNewsEmbed(item, guildCfg.language);
         const content = guildCfg.news.roleId ? `<@&${guildCfg.news.roleId}>` : undefined;
         await channel.send({ content, embeds: [embed] });
       }

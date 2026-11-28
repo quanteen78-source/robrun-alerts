@@ -46,7 +46,7 @@ export const setupNewsCommand = {
         await interaction.editReply({ content: t(lang, 'news.noNewsFound') });
         return;
       }
-      const embed = buildNewsEmbed(items[0], lang);
+      const embed = await buildNewsEmbed(items[0], lang);
       await interaction.channel.send({ embeds: [embed] });
       await interaction.editReply({ content: t(lang, 'news.testSent') });
       return;

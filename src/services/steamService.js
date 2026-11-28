@@ -54,24 +54,40 @@ export async function fetchLatestNews(count = 5) {
 export function cleanSteamMarkup(rawText = '', maxLen = 1200) {
   let text = String(rawText);
 
-  // Convert common Steam BBCode to Discord Markdown
+  // Convert Steam BBCode & HTML into clean, readable Discord Markdown with proper line breaks
   text = text
-    .replace(/\[h1\](.*?)\[\/h1\]/gis, '**$1**\n')
-    .replace(/\[h2\](.*?)\[\/h2\]/gis, '**$1**\n')
-    .replace(/\[h3\](.*?)\[\/h3\]/gis, '**$1**\n')
+    .replace(/\r\n/g, '\n')
+    .replace(/\[h1\](.*?)\[\/h1\]/gis, '\n**$1**\n')
+    .replace(/\[h2\](.*?)\[\/h2\]/gis, '\n**$1**\n')
+    .replace(/\[h3\](.*?)\[\/h3\]/gis, '\n**$1**\n')
     .replace(/\[b\](.*?)\[\/b\]/gis, '**$1**')
     .replace(/\[i\](.*?)\[\/i\]/gis, '*$1*')
     .replace(/\[u\](.*?)\[\/u\]/gis, '__$1__')
     .replace(/\[strike\](.*?)\[\/strike\]/gis, '~~$1~~')
     .replace(/\[url=(.*?)\](.*?)\[\/url\]/gis, '[$2]($1)')
-    .replace(/\[list\]|\[\/list\]|\[olist\]|\[\/olist\]/gi, '')
-    .replace(/\[\*\]/g, '• ')
     .replace(/\[img\].*?\[\/img\]/gis, '')
     .replace(/\{STEAM_CLAN_IMAGE\}\S+/g, '')
+    .replace(/\[\/p\]/gi, '\n\n')
+    .replace(/\[p\]/gi, '')
+    .replace(/\[list\]|\[olist\]/gi, '\n')
+    .replace(/\[\/list\]|\[\/olist\]/gi, '\n')
+    .replace(/\[\*\]/g, '\n• ')
+    .replace(/\[\/\*\]/g, '')
+    .replace(/\[\/quote\]/gi, '\n')
     .replace(/<br\s*\/?>/gi, '\n')
     .replace(/<\/p>/gi, '\n\n')
+    .replace(/<li[^>]*>/gi, '\n• ')
+    .replace(/<\/li>/gi, '')
+    .replace(/<\/h[1-6]>/gi, '\n')
     .replace(/<[^>]+>/g, '')
     .replace(/\[\/?[a-z0-9=*_-]+\]/gi, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/[ \t]+\n/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 
