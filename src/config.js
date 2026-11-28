@@ -10,8 +10,10 @@ export const config = {
   steamAppId: process.env.STEAM_APP_ID?.trim() || '4262460',
   defaultLang: (process.env.DEFAULT_LANG?.trim() || 'tr').toLowerCase(),
   statusTemplate: process.env.STATUS_TEMPLATE?.trim() || 'ROB RUN | {count} online',
+  enableMessageRelay: process.env.ENABLE_MESSAGE_RELAY === 'true',
   playerPollMs: Math.max(60, Number(process.env.PLAYER_POLL_SECONDS) || 180) * 1000,
   newsPollMs: Math.max(120, Number(process.env.NEWS_POLL_SECONDS) || 300) * 1000,
+  statusPollMs: Math.max(120, Number(process.env.STATUS_POLL_SECONDS) || 180) * 1000,
   wipeTickMs: Math.max(30, Number(process.env.WIPE_TICK_SECONDS) || 60) * 1000,
   port: Number(process.env.PORT) || 3000,
 };

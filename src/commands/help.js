@@ -26,6 +26,7 @@ export const helpCommand = {
           name: `👥 ${t(lang, 'help.generalTitle')}`,
           value: [
             `• \`/help\` — ${t(lang, 'help.cmdHelp')}`,
+            `• \`/status\` — ${t(lang, 'help.cmdStatus')}`,
             `• \`/guide item\` — ${t(lang, 'help.cmdGuideItem')}`,
             `• \`/guide map\` — ${t(lang, 'help.cmdGuideMap')}`,
             `• \`/guide heist\` — ${t(lang, 'help.cmdGuideHeist')}`,

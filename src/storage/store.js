@@ -17,6 +17,8 @@ export function createDefaultGuildConfig(guildId) {
       channelId: null,
       roleId: null,
       lastNewsGid: null,
+      statusAlerts: true,
+      relayChannelId: null,
     },
     wipe: {
       enabled: false,

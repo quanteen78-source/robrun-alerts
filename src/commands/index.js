@@ -7,6 +7,7 @@ import { setupWipeCommand } from './setupWipe.js';
 import { setupGuideCommand } from './setupGuide.js';
 import { guideCommand } from './guide.js';
 import { helpCommand } from './help.js';
+import { statusCommand } from './status.js';
 
 export const commands = [
   setupCommand,
@@ -16,6 +17,7 @@ export const commands = [
   setupGuideCommand,
   guideCommand,
   helpCommand,
+  statusCommand,
 ];
 
 export const commandMap = new Map(commands.map((cmd) => [cmd.data.name, cmd]));

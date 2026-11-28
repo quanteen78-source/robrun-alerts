@@ -8,6 +8,8 @@ import { buildSetupHubPayload, buildWipeSetupModal } from './commands/setup.js';
 import { getLastKnownPlayerCount, fetchLatestNews } from './services/steamService.js';
 import { startPresenceLoop, stopPresenceLoop } from './services/presenceService.js';
 import { startNewsLoop, stopNewsLoop } from './services/newsService.js';
+import { startStatusLoop, stopStatusLoop } from './services/statusService.js';
+import { handleRelayMessage } from './services/relayService.js';
 import {
   deployWipeTracker,
   refreshWipePanelMessage,
@@ -26,9 +28,12 @@ import {
 
 validateConfig();
 
-const client = new Client({
-  intents: [GatewayIntentBits.Guilds],
-});
+const intents = [GatewayIntentBits.Guilds];
+if (config.enableMessageRelay) {
+  intents.push(GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent);
+}
+
+const client = new Client({ intents });
 
 const httpServer = startHealthServer(() => ({
   botReady: client.isReady(),
@@ -47,8 +52,15 @@ client.once(Events.ClientReady, (readyClient) => {
   console.log(`[Discord] Logged in as ${readyClient.user.tag} across ${readyClient.guilds.cache.size} server(s).`);
   startPresenceLoop(readyClient);
   startNewsLoop(readyClient);
+  startStatusLoop(readyClient);
   startWipeLoop(readyClient);
 });
+
+if (config.enableMessageRelay) {
+  client.on(Events.MessageCreate, (message) => {
+    handleRelayMessage(message).catch((err) => console.warn('[Relay] Unhandled error:', err.message));
+  });
+}
 
 client.on(Events.InteractionCreate, async (interaction) => {
   try {
@@ -278,6 +290,7 @@ async function shutdown(signal) {
   console.log(`[System] Received ${signal}, shutting down gracefully...`);
   stopPresenceLoop();
   stopNewsLoop();
+  stopStatusLoop();
   stopWipeLoop();
   client.destroy();
   await store.close();
