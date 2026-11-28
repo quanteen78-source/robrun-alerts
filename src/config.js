@@ -5,6 +5,8 @@ export const config = {
   discordClientId: process.env.DISCORD_CLIENT_ID?.trim() || '',
   discordGuildId: process.env.DISCORD_GUILD_ID?.trim() || '',
   databaseUrl: process.env.DATABASE_URL?.trim() || '',
+  deeplApiKey: process.env.DEEPL_API_KEY?.trim() || '',
+  geminiApiKey: process.env.GEMINI_API_KEY?.trim() || '',
   steamAppId: process.env.STEAM_APP_ID?.trim() || '4262460',
   defaultLang: (process.env.DEFAULT_LANG?.trim() || 'tr').toLowerCase(),
   statusTemplate: process.env.STATUS_TEMPLATE?.trim() || 'ROB RUN | {count} online',
